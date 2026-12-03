@@ -1,0 +1,14 @@
+{
+  "name": "nearby-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Backend for the Nearby app. No npm dependencies: uses only built-in Node modules.",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test",
+    "make-role": "node scripts/make-role.js"
+  }
+}
